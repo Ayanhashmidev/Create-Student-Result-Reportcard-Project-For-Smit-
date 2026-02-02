@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #1207e4;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #ffffff;
+  color: black;
+}
+
+.result {
+  margin-top: 10px;
+  display: none;
+  font-size: 14px;
+}
+
+.semester {
+  margin-top: 8px;
+  padding: 8px;
+  background: #82bcf5;
+  border-radius: 6px;
+}
+
+.grade {
+  font-weight: bold;
+}
+
+.summary {
+  margin-top: 10px;
+  padding: 10px;
+  background: #2fafb6;
+  border-radius: 8px;
+  font-size: 14px;
+}
